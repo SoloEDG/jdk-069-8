@@ -2,6 +2,7 @@ import { Layers, RotateCcw } from 'lucide-react';
 import { DraftPanel } from '../features/draft';
 import { ExportPanel } from '../features/export';
 import { InspectionPanel, SideSwitch } from '../features/inspection';
+import { ShadingSection } from '../features/shading';
 import { WarpPanel } from '../features/warp';
 import { FabricCanvas, ReplayBar } from '../features/weave';
 import { useLoom } from './useLoom';
@@ -62,6 +63,8 @@ export function Studio() {
             <ExportPanel document={document} side={loom.side} />
           </aside>
         </div>
+
+        <ShadingSection document={document} issues={loom.issues} />
       </main>
     </>
   );
